@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "shard_mb": 64,
+  "entries": [
+    {
+      "original": "quasar_gen3_step1000.quasar",
+      "sha256": "b2e168a276c67a5a362fb217b238561971d87ff8db858140ef8824a6ecf0a39c",
+      "shards": [
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0000",
+          "sha256": "3499a0d5a849c43f032eafb0e8ff98d567f264406f8bc9c852246e4bfabf90d4",
+          "index": 0
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0001",
+          "sha256": "67467058c23f6f1668f9e5355f29e5e33790633ede9de6f2c48c8984d82eebc7",
+          "index": 1
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0002",
+          "sha256": "0c7e18f0e4aeaed020e96b4eadc37585fbf5f62f1e53f814521703e77eff2685",
+          "index": 2
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0003",
+          "sha256": "0038969f4d90a00e96745dfe3c06d25e977d3bbe7abfd599dd43572d04e468b4",
+          "index": 3
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0004",
+          "sha256": "770a78124d8c1534d350808b46fc52a2f65329699230b95a0bde78c9158bef51",
+          "index": 4
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0005",
+          "sha256": "1a6b847ccc25a226399442b027fb1a9aa2b803931b938d60f4c3a0f1c9c89364",
+          "index": 5
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0006",
+          "sha256": "ba7eb0e66667119989e904cd50a10bf61149c6592c56a4cd0f16a77e18491440",
+          "index": 6
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0007",
+          "sha256": "a9182aac8f6d75be1194a6ef03a8110dcc9ae66a2e921f7be3aef6ae3f3be83b",
+          "index": 7
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0008",
+          "sha256": "047078e531bf72a06a0f508039da12887f0d897a2335e6178771110a32a9c962",
+          "index": 8
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0009",
+          "sha256": "8b7b509afb71fc4d100de8aced68c5dcf8a6b5e2eeb8864ed4c2e2cb0f34ee74",
+          "index": 9
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0010",
+          "sha256": "656aded4c80d302a7cbb10417de30cf42d04215aa94021559a065db5cfeae56c",
+          "index": 10
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0011",
+          "sha256": "dd40c60e7445f3a5c58ace4b92280f940f6d0ef23e32349be98ce56baa32a60d",
+          "index": 11
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0012",
+          "sha256": "adaa30e2bf886892f6ee12aa300974b341087221d7a4f69023f03095694d956e",
+          "index": 12
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0013",
+          "sha256": "5bad48dfbfbfa66756be7df30d8506c997459856652b9210e44d060770768cf6",
+          "index": 13
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0014",
+          "sha256": "9584a9d00cf02a3d006f16fcc8e85343d91d01655473bda71cb81fc75fa56413",
+          "index": 14
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0015",
+          "sha256": "271a5318050a0f11f330dee4d6af0e4d779b0e7fbaee7273c37c23697e781242",
+          "index": 15
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0016",
+          "sha256": "ac1c4a5ba52ca0ac3a39c3dfc0d23c37d8f3764324af655692d571ad813e9286",
+          "index": 16
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0017",
+          "sha256": "87ad2f212d8969709cdc3e80d2b96c77e6553ebddda8d06a8ad18bc6e137f0b6",
+          "index": 17
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0018",
+          "sha256": "7b397cb778064f3046bddeb273a77b6f2bb60ef67de16ee52aa1edee68956aa2",
+          "index": 18
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0019",
+          "sha256": "0edb7b13a84b0522ddf713a82d8a58c2cefa80ac8292fae74ae0e797a5eb64de",
+          "index": 19
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0020",
+          "sha256": "317d7eeb915c1ad18344489d01318504870efcbcd7bcfdb031e70fee0e9fe80c",
+          "index": 20
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0021",
+          "sha256": "5f70ac426a7cdd276ac6fee49e1ed2450b8f8cf925de642d8bd69577ed0cf5d6",
+          "index": 21
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0022",
+          "sha256": "3fe566504c9f94a8284b5ccb4f00891d63a40309f30a9f1729171d578fdbd9c7",
+          "index": 22
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0023",
+          "sha256": "6b9a9cf0bc794b47623cb08250716d6d7f8795b2af6450c4e6a5b0aa20569f4d",
+          "index": 23
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0024",
+          "sha256": "d928dae0c914d38fbc9fb0624e83ed988bb4ec8c66b112078bc34a0b1cf95678",
+          "index": 24
+        },
+        {
+          "name": "quasar_gen3_step1000.quasar.gz.part0025",
+          "sha256": "fb71f8f84610a205325cfd0358e2bed6211655dc02ef0f7025784cd680fed427",
+          "index": 25
+        }
+      ]
+    }
+  ]
+}
